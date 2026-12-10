@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Golsa Teymouri 👋
 
-<!--
-**skinagallery-wq/skinagallery-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Digital Product Builder | Web Designer & Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+I build digital experiences, websites, applications, and AI-powered solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology, creative problem-solving, and turning ideas into practical digital products.
+
+### What I Do
+
+- 🌐 Web Design & Development
+- 🤖 Artificial Intelligence & AI Tools
+- 📱 Mobile Application Development
+- 💡 Digital Product Development
+- 🎨 UI/UX & Creative Digital Experiences
+
+### My Approach
+
+Always learning, exploring new technologies, and building meaningful solutions.
+
+### Contact
+
+📧 SkinaGallery@gmail.com
+
+---
+
+**Always Learning. Always Exploring. Always Building.**
