@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github_profile_banner.jpg" width="100%" alt="Golsa Teymouri - Digital Product Builder">
+</p>
+
 # Hi, I'm Golsa Teymouri 👋
 
 ### Digital Product Builder | Web Designer & Developer | AI Enthusiast
